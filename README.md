@@ -8,7 +8,7 @@ MCP server: `https://mcp.bloggity.io/mcp` (OAuth 2.1, browser sign-in on first u
 
 ## What you get
 
-- The `bloggity` MCP server with 34 tools (see [docs/server.md](docs/server.md)).
+- The `bloggity` MCP server with 36 tools (see [docs/server.md](docs/server.md)).
 - The `bloggity` skill: it teaches your agent the routine, so it offers the available actions on every Tasks item instead of just listing them, and checks with you before scheduling or spending credits. It also knows your plan: a Free account includes one keyword per blog, so it says what is locked and points to the upgrade instead of trying to add keywords.
 
 ## Scope
@@ -23,7 +23,7 @@ In Claude Code:
 /plugin install bloggity --marketplace vumpt/bloggity-mcp
 ```
 
-On claude.ai and in Cowork, install **Bloggity** from the Claude Directory. The plugin adds the Bloggity connector and the Bloggity skill. Sign-in starts on first use; you can try the brand preview before you have an account.
+On claude.ai and in Cowork, install **Bloggity** from the [Claude Directory](https://claude.ai/plugins/id/plugin_01KuyWNW8oj19m3xGBgwnDJP). The plugin adds the Bloggity connector and the Bloggity skill. Sign-in starts on first use; you can try the brand preview before you have an account.
 
 ## Set up with your agent
 
@@ -56,7 +56,7 @@ Two steps: connect the server, then add the skill.
 
 ### Step 1: connect the server
 
-Connect Bloggity as a standard remote MCP server. It works in any MCP client that supports HTTP servers with OAuth. Directory and marketplace listings are rolling out; see [docs/marketplaces.md](docs/marketplaces.md) for their status.
+Connect Bloggity as a standard remote MCP server. It works in any MCP client that supports HTTP servers with OAuth. Bloggity is listed in the [Claude Directory](https://claude.ai/plugins/id/plugin_01KuyWNW8oj19m3xGBgwnDJP) and on [Cursor Directory](https://cursor.directory/plugins/bloggity). Other listings are in progress; see [docs/marketplaces.md](docs/marketplaces.md) for their status.
 
 **Server URL:** `https://mcp.bloggity.io/mcp` (transport: Streamable HTTP; auth: OAuth, browser sign-in on first use)
 
@@ -83,7 +83,7 @@ claude mcp add --transport http bloggity https://mcp.bloggity.io/mcp
 codex mcp add bloggity --url https://mcp.bloggity.io/mcp
 ```
 
-- **Cursor:** add the generic config (without `type`) to `~/.cursor/mcp.json` or the project's `.cursor/mcp.json`.
+- **Cursor:** install from [Cursor Directory](https://cursor.directory/plugins/bloggity), or add the generic config (without `type`) to `~/.cursor/mcp.json` or the project's `.cursor/mcp.json`.
 - **Claude.ai, Cowork, ChatGPT:** add a custom connector with the server URL and sign in through the browser.
 - **Other clients:** use the client's "add remote/HTTP MCP server" option with the URL above.
 

@@ -1,21 +1,21 @@
 # Marketplace connectors
 
-One plugin, several marketplaces, none published yet. Each connector lives in a
+One plugin, several marketplaces. Claude and Cursor are published; the others are pending. Each connector lives in a
 dot-folder and points at the same `skills/` and the same hosted MCP URL. All
-install paths other than the generic remote-MCP config in the README are
-**pending**.
+install paths not marked Published below are **pending**. Status was last
+checked on 2026-11-30 from the owner's confirmation; verify the rest before relying on it.
 
 | Path | Client | Reads | Status |
 |---|---|---|---|
-| `.claude-plugin/plugin.json`, `marketplace.json` | Claude Code | `.mcp.json`, `skills/` (defaults) | Unpublished |
-| `.cursor-plugin/plugin.json` | Cursor | `mcp.json`, `skills/` (defaults) | Unpublished |
+| `.claude-plugin/plugin.json`, `marketplace.json` | Claude Code | `.mcp.json`, `skills/` (defaults) | Published (Claude plugin directory: <https://claude.ai/plugins/id/plugin_01KuyWNW8oj19m3xGBgwnDJP>) |
+| `.cursor-plugin/plugin.json` | Cursor | `mcp.json`, `skills/` (defaults) | Published (<https://cursor.directory/plugins/bloggity>) |
 | `.codex-plugin/plugin.json`, `.agents/plugins/marketplace.json` | Codex | `agents/codex/.mcp.json`, `skills/` | Unpublished |
 | `.grok-plugin/plugin.json` | Grok Build | `.mcp.json`, `skills/` | Unpublished |
-| hosted server URL | Claude Connectors Directory | `https://mcp.bloggity.io/mcp` | Not submitted |
+| hosted server URL | Claude Connectors Directory | `https://mcp.bloggity.io/mcp` | Published (paired with the plugin listing) |
 | hosted server URL | ChatGPT plugin directory | `https://mcp.bloggity.io/mcp` | Not submitted |
 | `server.json` | Official MCP Registry | `server.json` | Not published |
 | hosted server URL | Smithery | `https://mcp.bloggity.io/mcp` | Not submitted |
-| `glama.json` | Glama | `glama.json`, hosted server URL | Not claimed |
+| `glama.json` | Glama | `glama.json`, hosted server URL | Listed (badge in README); claim status unconfirmed |
 | hosted server URL | mcp.so | `https://mcp.bloggity.io/mcp` | Not submitted |
 
 Accuracy notes: the Claude Code and Grok layouts were checked against their
