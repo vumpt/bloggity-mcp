@@ -25,6 +25,25 @@ In Claude Code:
 
 On claude.ai and in Cowork, install **Bloggity** from the [Claude Directory](https://claude.ai/plugins/id/plugin_01KuyWNW8oj19m3xGBgwnDJP). The plugin adds the Bloggity connector and the Bloggity skill. Sign-in starts on first use; you can try the brand preview before you have an account.
 
+## Install in Hermes Agent
+
+Hermes Agent (Nous Research) reads this repo as a portable Agent Plugins v1 package: `plugin.json` at the root, the skill in `skills/bloggity/`, and the server entry in the root `mcp.json`.
+
+```
+hermes plugins install vumpt/bloggity-mcp --no-enable
+hermes plugins enable bloggity
+```
+
+Or skip the plugin and add the server in `~/.hermes/config.yaml`:
+
+```yaml
+mcp_servers:
+  bloggity:
+    url: https://mcp.bloggity.io/mcp
+```
+
+Then ask the agent to run `whoami` to confirm the account. Copy `skills/bloggity/` into your Hermes skills folder if you used the config route.
+
 ## Set up with your agent
 
 Copy this prompt into your coding agent (Claude Code, Cursor, Codex, Grok or any MCP-capable agent) and it will set Bloggity up for you:
