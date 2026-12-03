@@ -5,6 +5,7 @@ import { readFile, access } from "node:fs/promises";
 const errors = [];
 const kebab = /^[a-z0-9](?:[a-z0-9-]*[a-z0-9])?$/;
 const manifests = [".cursor-plugin", ".claude-plugin", ".codex-plugin", ".grok-plugin"];
+const bare = ["plugin.json"]; // Hermes Agent Plugins v1: root manifest, kept minimal (unknown top-level fields are rejected)
 const exists = (p) => access(p).then(() => true, () => false);
 
 async function json(p) {
@@ -28,6 +29,14 @@ for (const dir of manifests) {
   for (const k of ["skills", "mcpServers", "logo"]) {
     if (m[k] && !(await exists(m[k]))) errors.push(`${dir}: ${k} path not found: ${m[k]}`);
   }
+}
+for (const f of bare) {
+  const m = await json(f);
+  if (!m) continue;
+  if (!kebab.test(m.name ?? "")) errors.push(`${f}: name must be kebab-case`);
+  for (const k of ["version", "description"]) if (!m[k]) errors.push(`${f}: missing ${k}`);
+  for (const k of Object.keys(m)) if (!["name", "version", "description"].includes(k)) errors.push(`${f}: unexpected top-level field ${k}`);
+  versions.add(m.version);
 }
 const registry = await json("server.json");
 if (registry) versions.add(registry.version);

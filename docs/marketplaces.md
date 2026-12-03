@@ -11,6 +11,7 @@ checked on 2026-11-30 from the owner's confirmation; verify the rest before rely
 | `.cursor-plugin/plugin.json` | Cursor | `mcp.json`, `skills/` (defaults) | Published (<https://cursor.directory/plugins/bloggity>) |
 | `.codex-plugin/plugin.json`, `.agents/plugins/marketplace.json` | Codex | `agents/codex/.mcp.json`, `skills/` | Unpublished |
 | `.grok-plugin/plugin.json` | Grok Build | `.mcp.json`, `skills/` | Unpublished |
+| `plugin.json`, `mcp.json`, `skills/` | Hermes Agent (Nous Research) | `mcp.json`, `skills/` (fixed locations) | Unpublished; installable from GitHub. OAuth for package MCP servers is unconfirmed in Hermes docs: test `whoami` |
 | hosted server URL | Claude Connectors Directory | `https://mcp.bloggity.io/mcp` | Published (paired with the plugin listing) |
 | hosted server URL | ChatGPT plugin directory | `https://mcp.bloggity.io/mcp` | Not submitted |
 | `server.json` | Official MCP Registry | `server.json` | Not published |
