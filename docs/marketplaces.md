@@ -8,10 +8,10 @@ checked on 2026-11-30 from the owner's confirmation; verify the rest before rely
 | Path | Client | Reads | Status |
 |---|---|---|---|
 | `.claude-plugin/plugin.json`, `marketplace.json` | Claude Code | `.mcp.json`, `skills/` (defaults) | Published (Claude plugin directory: <https://claude.ai/plugins/id/plugin_01KuyWNW8oj19m3xGBgwnDJP>) |
-| `.cursor-plugin/plugin.json` | Cursor | `mcp.json`, `skills/` (defaults) | Published (<https://cursor.directory/plugins/bloggity>) |
+| `.cursor-plugin/plugin.json` | Cursor | `agents/cursor/mcp.json`, `skills/` | Published (<https://cursor.directory/plugins/bloggity>) |
 | `.codex-plugin/plugin.json`, `.agents/plugins/marketplace.json` | Codex | `agents/codex/.mcp.json`, `skills/` | Unpublished |
 | `.grok-plugin/plugin.json` | Grok Build | `.mcp.json`, `skills/` | Unpublished |
-| `plugin.json`, `mcp.json`, `skills/` | Hermes Agent (Nous Research) | `mcp.json`, `skills/` (fixed locations) | Unpublished; installable from GitHub. OAuth for package MCP servers is unconfirmed in Hermes docs: test `whoami` |
+| `plugin.json`, `mcp.json`, `skills/` | Hermes Agent (Nous Research) | root `mcp.json` (Agent Plugins v1 format: needs `$schema` and `type: streamable-http`), `skills/` | Unpublished; installable from GitHub. OAuth for package MCP servers is unconfirmed in Hermes docs: test `whoami` |
 | hosted server URL | Claude Connectors Directory | `https://mcp.bloggity.io/mcp` | Published (paired with the plugin listing) |
 | hosted server URL | ChatGPT plugin directory | `https://mcp.bloggity.io/mcp` | Not submitted |
 | `server.json` | Official MCP Registry | `server.json` | Not published |
