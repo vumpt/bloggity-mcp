@@ -51,7 +51,10 @@ user what Bloggity understands about their product before they sign up.
    `description`, 3 `colors` (hex), 3 `tone` words, and `signUpUrl`.
 3. In clients that show cards, the user already sees the result as a card
    with a "build my blog" button. Do not repeat it: reply in one or two
-   sentences and give `signUpUrl`. In text-only clients, show the name, the
+   sentences and give `signUpUrl`. In chat apps
+   such as Telegram, the result can also include a PNG image of the preview.
+   Send that image to the user, and add `signUpUrl` as a link in the same
+   message. Do not retype the details. In text-only clients, show the name, the
    one-line description, the three colours (with their hex codes) and the
    tone words, and say this is how Bloggity would match its posts to their
    brand.
