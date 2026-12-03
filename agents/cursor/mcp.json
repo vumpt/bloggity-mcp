@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "bloggity": {
+      "url": "https://mcp.bloggity.io/mcp",
+      "headers": { "X-Source-Name": "cursor-plugin" }
+    }
+  }
+}

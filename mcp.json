@@ -1,8 +1,10 @@
 {
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/mcp.schema.json",
   "mcpServers": {
     "bloggity": {
+      "type": "streamable-http",
       "url": "https://mcp.bloggity.io/mcp",
-      "headers": { "X-Source-Name": "cursor-plugin" }
+      "headers": { "X-Source-Name": "hermes-plugin" }
     }
   }
 }

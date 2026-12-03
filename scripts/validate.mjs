@@ -35,7 +35,7 @@ for (const f of bare) {
   if (!m) continue;
   if (!kebab.test(m.name ?? "")) errors.push(`${f}: name must be kebab-case`);
   for (const k of ["version", "description"]) if (!m[k]) errors.push(`${f}: missing ${k}`);
-  for (const k of Object.keys(m)) if (!["name", "version", "description"].includes(k)) errors.push(`${f}: unexpected top-level field ${k}`);
+  for (const k of Object.keys(m)) if (!["$schema","name","version","description","author","homepage","repository","license","keywords"].includes(k)) errors.push(`${f}: unexpected top-level field ${k}`);
   versions.add(m.version);
 }
 const registry = await json("server.json");
@@ -44,7 +44,7 @@ if (registry && registry.remotes?.[0]?.url !== "https://mcp.bloggity.io/mcp") er
 await json("glama.json");
 if (versions.size > 1) errors.push(`versions differ across manifests and server.json: ${[...versions]}`);
 
-const mcpFiles = [".mcp.json", "mcp.json", "agents/codex/.mcp.json"];
+const mcpFiles = [".mcp.json", "mcp.json", "agents/cursor/mcp.json", "agents/codex/.mcp.json"];
 for (const f of mcpFiles) {
   const c = await json(f);
   if (c && !/^https:\/\//.test(c.mcpServers?.bloggity?.url ?? "")) errors.push(`${f}: bloggity url must be https`);
